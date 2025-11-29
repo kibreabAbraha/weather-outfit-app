@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather Outfit Recommender</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Weather Outfit Recommender</h1>
+
+  <div class="card">
+    <input id="city" type="text" placeholder="Enter city..." />
+    <button id="checkBtn">Check Weather</button>
+
+    <div id="loading" class="loading hidden">Loading...</div>
+    <div id="output" class="result hidden"></div>
+
+    <div id="extra-image" class="hidden">
+      <img id="extra-img" src="" alt="Extra Image" />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+/* Full-page default background */
+body {
+  background-image: url('images/background.jpg');
+   /* default background */
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  color: #000;
+  text-align: center;
+}
+
+/* Page heading */
+h1 {
+  font-size: 80px;  
+  margin-top: 80px;
+  color: #801717;
+}
+
+/* Card container */
+.card {
+  background: rgba(255, 255, 255, 0.5); /* semi-transparent */
+  padding: 40px;                /* more space inside */
+  border-radius: 15px;          /* slightly bigger rounded corners */
+  box-shadow: 0 0 25px rgba(0,0,0,0.25); /* stronger shadow for bigger card */
+  width: 95%;                   /* almost full width on small screens */
+  max-width: 900px;             /* bigger max width */
+  margin: 40px auto;            /* center on page */
+  text-align: center;
+}
+/* City input box */
+#city {
+  width: 70%;           /* bigger input field */
+  max-width: 500px;
+  padding: 12px 15px;   /* larger padding for bigger feel */
+  font-size: 18px;      /* bigger text */
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 15px;
+}
+
+/* Check Weather button */
+#checkBtn {
+  padding: 12px 25px;      /* bigger button */
+  font-size: 18px;         /* bigger text */
+  background-color: #007BFF; /* nice blue color */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+#checkBtn:hover {
+  background-color: #0056b3; /* darker blue on hover */
+}
+
+
+/* Weather result container */
+.result {
+    background-image:url("images/yourExtraImage.jpg") ;
+  background: rgba(255, 255, 255, 0.6); /* slight white overlay */
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 15px;
+
+}
+
+/* Extra image styling */
+#extra-image img {
+  width: 250px; /* smaller than full card, looks nice */
+  height: auto;
+  border-radius: 12px;
+  margin-top: 15px;
+}
+
+/* Loading text */
+.loading {
+  margin-top: 10px;
+}
+
+/* Hidden utility */
+.hidden {
+  display: none;
+}
+
+/* Weather icon */
+.weather-icon {
+  width: 80px;
+  height: 80px;
+}
+
+/* Outfit photo */
+.outfit-photo {
+  width: 150px;
+  height: auto;
+  margin-top: 10px;
+  border-radius: 8px;
+}
